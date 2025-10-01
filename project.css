@@ -1,0 +1,140 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    background-color: #FFF;
+    color: white;
+    margin: 0%;
+      background-color: rgb(8, 8, 8);
+    
+}
+
+a {
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 18px;
+    margin-right: 20px;
+}
+.main_div{
+    margin: 50px;
+    position: relative;
+    height: 830px;
+  
+}
+.nav_bar{
+    position: relative;
+}
+.nav_center{
+    position:absolute;
+    left: 50%;
+    font-size: 35px;
+}
+.nav_right{
+      position:absolute;
+    right: 0%;
+}
+.center_text{
+    font-size: 210px;
+    font-family:Roboto;
+   position: relative;
+   z-index: 20;
+   background-color: transparent;
+    overflow: hidden;
+}
+h1{
+    color: rgb(252, 252, 252);
+    /* margin-left: 100px; */
+    background: linear-gradient(to bottom, white, black); /* gradient from top to bottom */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.last_text {
+    display: inline-block;
+    width: 400px;
+    /* background-color: red; */
+    font-family:Roboto;
+    font-size: 18px;
+}
+.h5{
+    margin-top: 10%;
+}
+.image_div {
+  
+    height: 500px;
+    width: 1000px;
+    position: absolute ;
+    left: 30%;
+    bottom: 10%;
+    background-color: transparent;
+    /* background-color: black; */
+    /* transform: translateX(-50%); center align horizontally */
+}
+.image{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    height: 500px;
+    width: 1000px;
+    background-color: transparent;
+    /* z-index: ; */
+}
+.image_1{
+    height: 400px;
+    width: 300px;
+    background-image: url("young-beautiful-girl-posing-black-leather-jacket-park.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    top: 25%;
+    left: 5%;
+     transform: rotate(20deg);
+    /* bottom: 0; */
+    z-index: 10;
+    border-radius: 10px;
+    
+}
+.image_2{
+    height: 400px;
+    width: 300px;
+    background-image: url("serene-boy-posing-with-plaid-shirt.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    left: 30%;
+    top: 20%;
+    border-radius: 10px;
+     transform: rotate(20deg);
+
+    z-index: 20;
+    
+
+}
+.image_3{
+    height: 400px;
+    width: 300px;
+    background-image: url("young-woman-portrait-street.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    z-index: 10;
+    right: 15%;
+
+     transform: rotate(20deg);
+
+    top: 20%;
+    border-radius: 10px;
+}
+
+.footer {
+    font-weight: bold;
+    font-family: Roboto;
+    font-size: 30px;
+    margin-top: 50px; /* space from content above */
+    display: flex;
+    justify-content: space-between; /* left and right content */
+}
+
